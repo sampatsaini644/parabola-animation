@@ -21,9 +21,9 @@ config.renderer = "cairo"
 # BACKGROUND COLORS
 # ==============================================
 
-BG_DARK = "#020817"       # Permanent dark background
-BG_CENTER = "#123D75"     # Original center color (currently unused)
-BG_GLOW = "#1B5BA0"       # Initial glow color
+BG_DARK = "#0C193C"       # Permanent dark background
+BG_CENTER = "#3D74BC"     # Original center color (currently unused)
+BG_GLOW = "#3A7EC6"       # Initial glow color
 
 # ==============================================
 # RADIAL GLOW BACKGROUND
@@ -120,7 +120,7 @@ class Animation1(ThreeDScene):
         # ==================================
 
         brand = Text(
-            "MATHSPHARE",
+            "MATH-SPHARE",
             font="Arial",
             font_size=14,
             weight=BOLD,
@@ -349,7 +349,8 @@ class Animation1(ThreeDScene):
                 weight=BOLD
             )
 
-            heading.scale_to_fit_width(4.5)
+            heading.scale_to_fit_width(0.5)
+            heading.scale_to_fit_height(0.2)
 
             heading.move_to(
                 title_bar.get_center()
@@ -362,12 +363,12 @@ class Animation1(ThreeDScene):
 
             equation = MathTex(
                 symbol,
-                font_size=65,
+                font_size=200,
                 color=WHITE
             )
 
-            equation.scale_to_fit_width(3.8)
-            equation.scale_to_fit_height(4)
+            equation.scale_to_fit_width(2)
+            equation.scale_to_fit_height(2)
 
             equation.move_to(
                 UP * 0.60

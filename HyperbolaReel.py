@@ -69,7 +69,7 @@ class HyperbolaGeometryReveal(Scene):
         ).move_to(flower_center)
 
         brand = Text(
-            "MATHSPHARE",
+            "MATH-SPHARE",
             font="Arial",
             font_size=14,
             weight=BOLD,

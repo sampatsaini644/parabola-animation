@@ -71,7 +71,7 @@ class EllipseGeometryReveal1(Scene):
         flower = VGroup(petals, flower_core)
 
         brand = Text(
-            "MATHSPHARE",
+            "MATH-SPHARE",
             font="Arial",
             font_size=14,
             weight=BOLD,

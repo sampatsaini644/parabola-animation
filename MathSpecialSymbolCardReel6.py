@@ -120,7 +120,7 @@ class Animation2(ThreeDScene):
         # ==================================
 
         brand = Text(
-            "MATHSPHARE",
+            "MATH-SPHARE",
             font="Arial",
             font_size=14,
             weight=BOLD,
@@ -159,7 +159,7 @@ class Animation2(ThreeDScene):
         # ==========================================
 
         title_text = Text(
-            "FAMOUS | Math Constants..!",
+            "MATH | Special Symbols..!",
             font_size=48,
             color="#FF69B4",
             weight=BOLD,
@@ -338,7 +338,7 @@ class Animation2(ThreeDScene):
                 weight=BOLD
             )
 
-            heading.scale_to_fit_width(2)
+           
 
             heading.move_to(
                 title_bar.get_center()
@@ -351,12 +351,11 @@ class Animation2(ThreeDScene):
 
             equation = MathTex(
                 symbol,
-                font_size=65,
+                font_size=230,
                 color=WHITE
             )
-
-            equation.scale_to_fit_width(2.5)
-            equation.scale_to_fit_height(3.5)
+          
+            equation.scale_to_fit_height(2.9)
 
             equation.move_to(card.get_center() + UP*0.5)
 
@@ -371,8 +370,6 @@ class Animation2(ThreeDScene):
                 color=WHITE,
                 weight=BOLD
             )
-
-            value_text.scale_to_fit_width(4)
 
             value_text.move_to(
                 DOWN * 2.2

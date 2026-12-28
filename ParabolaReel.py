@@ -71,7 +71,7 @@ class ParabolaGeometryReveal1(Scene):
         # ==================================
 
         brand = Text(
-            "MATHSPHARE",
+            "MATH-SPHARE",
             font="Arial",
             font_size=14,
             weight=BOLD,
