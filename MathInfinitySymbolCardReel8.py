@@ -120,7 +120,7 @@ class Animation4(ThreeDScene):
         # ==================================
 
         brand = Text(
-            "MATHSPHARE",
+            "MATH-SPHARE",
             font="Arial",
             font_size=14,
             weight=BOLD,
@@ -333,12 +333,10 @@ class Animation4(ThreeDScene):
 
             heading = Text(
                 title,
-                font_size=30,
+                font_size=20,
                 color=WHITE,
                 weight=BOLD
             )
-
-            heading.scale_to_fit_width(2)
 
             heading.move_to(
                 title_bar.get_center()
@@ -351,12 +349,11 @@ class Animation4(ThreeDScene):
 
             equation = MathTex(
                 symbol,
-                font_size=75,
+                font_size=100,
                 color=WHITE
             )
 
-            equation.scale_to_fit_width(1)
-            equation.scale_to_fit_height(1.2)
+            
 
             equation.move_to(card.get_center() + UP*0.5)
 
